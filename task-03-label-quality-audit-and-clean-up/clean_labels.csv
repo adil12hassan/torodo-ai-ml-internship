@@ -1,0 +1,451 @@
+image_id,batch,A,B,C,clean_label,basis
+patch_0001,1,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0002,1,ok,ok,,ok,all inspectors agree
+patch_0003,1,stain,stain,,stain,all inspectors agree
+patch_0004,1,ok,broken_end,,ok,majority / house rule
+patch_0005,1,stain,ok,,stain,majority / house rule
+patch_0006,1,broken_end,slub,,broken_end,majority / house rule
+patch_0007,1,stain,stain,,stain,all inspectors agree
+patch_0008,1,slub,broken_end,,slub,majority / house rule
+patch_0009,1,ok,ok,,ok,all inspectors agree
+patch_0010,1,slub,slub,,slub,all inspectors agree
+patch_0011,1,hole,hole,,hole,all inspectors agree
+patch_0012,1,stain,stain,,stain,all inspectors agree
+patch_0013,1,slub,slub,,slub,all inspectors agree
+patch_0014,1,ok,ok,,ok,all inspectors agree
+patch_0015,1,ok,ok,,ok,all inspectors agree
+patch_0016,1,ok,ok,,ok,all inspectors agree
+patch_0017,1,ok,ok,,ok,all inspectors agree
+patch_0018,1,hole,hole,,hole,all inspectors agree
+patch_0019,1,ok,ok,,ok,all inspectors agree
+patch_0020,1,ok,ok,,ok,all inspectors agree
+patch_0021,1,stain,stain,,stain,all inspectors agree
+patch_0022,1,slub,slub,,slub,all inspectors agree
+patch_0023,1,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0024,1,hole,hole,,hole,all inspectors agree
+patch_0025,1,stain,stain,,stain,all inspectors agree
+patch_0026,1,ok,ok,,ok,all inspectors agree
+patch_0027,1,stain,ok,,stain,majority / house rule
+patch_0028,1,stain,stain,,stain,all inspectors agree
+patch_0029,1,ok,ok,,ok,all inspectors agree
+patch_0030,1,slub,slub,,slub,all inspectors agree
+patch_0031,1,ok,ok,,ok,all inspectors agree
+patch_0032,1,hole,hole,,hole,all inspectors agree
+patch_0033,1,hole,hole,,hole,all inspectors agree
+patch_0034,1,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0035,1,ok,ok,,ok,all inspectors agree
+patch_0036,1,stain,stain,,stain,all inspectors agree
+patch_0037,1,hole,ok,,hole,majority / house rule
+patch_0038,1,ok,ok,,ok,all inspectors agree
+patch_0039,1,hole,hole,,hole,all inspectors agree
+patch_0040,1,ok,stain,,ok,majority / house rule
+patch_0041,1,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0042,1,hole,ok,,hole,majority / house rule
+patch_0043,1,ok,slub,,ok,majority / house rule
+patch_0044,1,ok,ok,,ok,all inspectors agree
+patch_0045,1,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0046,1,stain,stain,,stain,all inspectors agree
+patch_0047,1,stain,ok,,stain,majority / house rule
+patch_0048,1,ok,ok,,ok,all inspectors agree
+patch_0049,1,ok,ok,,ok,all inspectors agree
+patch_0050,1,ok,ok,,ok,all inspectors agree
+patch_0051,2,hole,hole,,hole,all inspectors agree
+patch_0052,2,ok,ok,,ok,all inspectors agree
+patch_0053,2,stain,stain,,stain,all inspectors agree
+patch_0054,2,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0055,2,ok,hole,,ok,majority / house rule
+patch_0056,2,ok,stain,,ok,majority / house rule
+patch_0057,2,hole,stain,,hole,majority / house rule
+patch_0058,2,ok,ok,,ok,all inspectors agree
+patch_0059,2,slub,slub,,slub,all inspectors agree
+patch_0060,2,hole,hole,,hole,all inspectors agree
+patch_0061,2,stain,stain,,stain,all inspectors agree
+patch_0062,2,ok,ok,,ok,all inspectors agree
+patch_0063,2,ok,ok,,ok,all inspectors agree
+patch_0064,2,ok,ok,,ok,all inspectors agree
+patch_0065,2,stain,stain,,stain,all inspectors agree
+patch_0066,2,slub,ok,,slub,majority / house rule
+patch_0067,2,ok,ok,,ok,all inspectors agree
+patch_0068,2,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0069,2,ok,ok,,ok,all inspectors agree
+patch_0070,2,ok,ok,,ok,all inspectors agree
+patch_0071,2,stain,stain,,stain,all inspectors agree
+patch_0072,2,slub,slub,,slub,all inspectors agree
+patch_0073,2,hole,hole,,hole,all inspectors agree
+patch_0074,2,ok,ok,,ok,all inspectors agree
+patch_0075,2,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0076,2,slub,slub,,slub,all inspectors agree
+patch_0077,2,ok,ok,,ok,all inspectors agree
+patch_0078,2,hole,hole,,hole,all inspectors agree
+patch_0079,2,ok,ok,,ok,all inspectors agree
+patch_0080,2,hole,hole,,hole,all inspectors agree
+patch_0081,2,ok,ok,,ok,all inspectors agree
+patch_0082,2,slub,slub,,slub,all inspectors agree
+patch_0083,2,stain,stain,,stain,all inspectors agree
+patch_0084,2,ok,ok,,ok,all inspectors agree
+patch_0085,2,ok,ok,,ok,all inspectors agree
+patch_0086,2,stain,stain,,stain,all inspectors agree
+patch_0087,2,stain,stain,,stain,all inspectors agree
+patch_0088,2,ok,ok,,ok,all inspectors agree
+patch_0089,2,ok,ok,,ok,all inspectors agree
+patch_0090,2,ok,ok,,ok,all inspectors agree
+patch_0091,2,stain,stain,,stain,all inspectors agree
+patch_0092,2,ok,ok,,ok,all inspectors agree
+patch_0093,2,stain,stain,,stain,all inspectors agree
+patch_0094,2,stain,stain,,stain,all inspectors agree
+patch_0095,2,ok,ok,,ok,all inspectors agree
+patch_0096,2,ok,ok,,ok,all inspectors agree
+patch_0097,2,hole,hole,,hole,all inspectors agree
+patch_0098,2,stain,stain,,stain,all inspectors agree
+patch_0099,2,stain,stain,,stain,all inspectors agree
+patch_0100,2,slub,slub,,slub,all inspectors agree
+patch_0101,3,ok,ok,,ok,all inspectors agree
+patch_0102,3,ok,ok,,ok,all inspectors agree
+patch_0103,3,stain,stain,,stain,all inspectors agree
+patch_0104,3,hole,hole,,hole,all inspectors agree
+patch_0105,3,ok,stain,,ok,majority / house rule
+patch_0106,3,ok,stain,,ok,majority / house rule
+patch_0107,3,stain,stain,,stain,all inspectors agree
+patch_0108,3,stain,stain,,stain,all inspectors agree
+patch_0109,3,ok,ok,,ok,all inspectors agree
+patch_0110,3,ok,ok,,ok,all inspectors agree
+patch_0111,3,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0112,3,ok,ok,,ok,all inspectors agree
+patch_0113,3,stain,stain,,stain,all inspectors agree
+patch_0114,3,ok,ok,,ok,all inspectors agree
+patch_0115,3,slub,slub,,slub,all inspectors agree
+patch_0116,3,ok,ok,,ok,all inspectors agree
+patch_0117,3,ok,ok,,ok,all inspectors agree
+patch_0118,3,ok,ok,,ok,all inspectors agree
+patch_0119,3,stain,stain,,stain,all inspectors agree
+patch_0120,3,ok,ok,,ok,all inspectors agree
+patch_0121,3,hole,hole,,hole,all inspectors agree
+patch_0122,3,hole,hole,,hole,all inspectors agree
+patch_0123,3,ok,ok,,ok,all inspectors agree
+patch_0124,3,ok,ok,,ok,all inspectors agree
+patch_0125,3,ok,ok,,ok,all inspectors agree
+patch_0126,3,ok,ok,,ok,all inspectors agree
+patch_0127,3,stain,stain,,stain,all inspectors agree
+patch_0128,3,slub,broken_end,,slub,majority / house rule
+patch_0129,3,ok,ok,,ok,all inspectors agree
+patch_0130,3,stain,stain,,stain,all inspectors agree
+patch_0131,3,ok,ok,,ok,all inspectors agree
+patch_0132,3,ok,ok,,ok,all inspectors agree
+patch_0133,3,hole,hole,,hole,all inspectors agree
+patch_0134,3,stain,ok,,stain,majority / house rule
+patch_0135,3,ok,ok,,ok,all inspectors agree
+patch_0136,3,hole,hole,,hole,all inspectors agree
+patch_0137,3,ok,ok,,ok,all inspectors agree
+patch_0138,3,ok,ok,,ok,all inspectors agree
+patch_0139,3,slub,slub,,slub,all inspectors agree
+patch_0140,3,ok,ok,,ok,all inspectors agree
+patch_0141,3,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0142,3,broken_end,broken_end,,broken_end,all inspectors agree
+patch_0143,3,stain,stain,,stain,all inspectors agree
+patch_0144,3,stain,stain,,stain,all inspectors agree
+patch_0145,3,ok,hole,,ok,majority / house rule
+patch_0146,3,ok,ok,,ok,all inspectors agree
+patch_0147,3,ok,ok,,ok,all inspectors agree
+patch_0148,3,slub,slub,,slub,all inspectors agree
+patch_0149,3,stain,stain,,stain,all inspectors agree
+patch_0150,3,stain,stain,,stain,all inspectors agree
+patch_0151,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0152,4,stain,stain,stain,stain,all inspectors agree
+patch_0153,4,ok,ok,ok,ok,all inspectors agree
+patch_0154,4,hole,hole,hole,hole,all inspectors agree
+patch_0155,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0156,4,ok,ok,ok,ok,all inspectors agree
+patch_0157,4,stain,stain,stain,stain,all inspectors agree
+patch_0158,4,ok,ok,ok,ok,all inspectors agree
+patch_0159,4,slub,slub,broken_end,slub,majority / house rule
+patch_0160,4,ok,ok,ok,ok,all inspectors agree
+patch_0161,4,ok,ok,ok,ok,all inspectors agree
+patch_0162,4,stain,ok,ok,ok,majority / house rule
+patch_0163,4,ok,ok,ok,ok,all inspectors agree
+patch_0164,4,slub,slub,slub,slub,all inspectors agree
+patch_0165,4,ok,ok,ok,ok,all inspectors agree
+patch_0166,4,ok,ok,ok,ok,all inspectors agree
+patch_0167,4,stain,stain,stain,stain,all inspectors agree
+patch_0168,4,ok,ok,ok,ok,all inspectors agree
+patch_0169,4,slub,slub,broken_end,slub,majority / house rule
+patch_0170,4,hole,hole,hole,hole,all inspectors agree
+patch_0171,4,slub,stain,slub,slub,majority / house rule
+patch_0172,4,ok,ok,ok,ok,all inspectors agree
+patch_0173,4,hole,hole,hole,hole,all inspectors agree
+patch_0174,4,hole,stain,ok,hole,majority / house rule
+patch_0175,4,slub,slub,slub,slub,all inspectors agree
+patch_0176,4,stain,stain,stain,stain,all inspectors agree
+patch_0177,4,slub,broken_end,broken_end,broken_end,majority / house rule
+patch_0178,4,hole,stain,stain,stain,majority / house rule
+patch_0179,4,hole,hole,stain,hole,majority / house rule
+patch_0180,4,ok,hole,ok,ok,majority / house rule
+patch_0181,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0182,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0183,4,ok,broken_end,ok,ok,majority / house rule
+patch_0184,4,slub,slub,slub,slub,all inspectors agree
+patch_0185,4,ok,ok,ok,ok,all inspectors agree
+patch_0186,4,hole,hole,hole,hole,all inspectors agree
+patch_0187,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0188,4,ok,hole,ok,ok,majority / house rule
+patch_0189,4,broken_end,slub,slub,slub,majority / house rule
+patch_0190,4,ok,ok,ok,ok,all inspectors agree
+patch_0191,4,hole,hole,hole,hole,all inspectors agree
+patch_0192,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0193,4,slub,slub,slub,slub,all inspectors agree
+patch_0194,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0195,4,ok,ok,ok,ok,all inspectors agree
+patch_0196,4,ok,ok,ok,ok,all inspectors agree
+patch_0197,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0198,4,ok,ok,ok,ok,all inspectors agree
+patch_0199,4,stain,stain,stain,stain,all inspectors agree
+patch_0200,4,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0201,5,hole,hole,hole,hole,all inspectors agree
+patch_0202,5,ok,ok,ok,ok,all inspectors agree
+patch_0203,5,hole,broken_end,hole,hole,majority / house rule
+patch_0204,5,hole,hole,hole,hole,all inspectors agree
+patch_0205,5,hole,hole,hole,hole,all inspectors agree
+patch_0206,5,stain,stain,ok,stain,majority / house rule
+patch_0207,5,ok,slub,ok,ok,majority / house rule
+patch_0208,5,hole,hole,hole,hole,all inspectors agree
+patch_0209,5,ok,ok,ok,ok,all inspectors agree
+patch_0210,5,ok,ok,ok,ok,all inspectors agree
+patch_0211,5,ok,ok,ok,ok,all inspectors agree
+patch_0212,5,ok,ok,ok,ok,all inspectors agree
+patch_0213,5,ok,ok,ok,ok,all inspectors agree
+patch_0214,5,ok,ok,ok,ok,all inspectors agree
+patch_0215,5,ok,ok,ok,ok,all inspectors agree
+patch_0216,5,slub,ok,slub,slub,majority / house rule
+patch_0217,5,slub,slub,slub,slub,all inspectors agree
+patch_0218,5,ok,ok,ok,ok,all inspectors agree
+patch_0219,5,ok,ok,ok,ok,all inspectors agree
+patch_0220,5,stain,stain,stain,stain,all inspectors agree
+patch_0221,5,stain,hole,ok,stain,majority / house rule
+patch_0222,5,broken_end,hole,broken_end,broken_end,majority / house rule
+patch_0223,5,stain,stain,ok,stain,majority / house rule
+patch_0224,5,ok,ok,ok,ok,all inspectors agree
+patch_0225,5,stain,stain,stain,stain,all inspectors agree
+patch_0226,5,ok,ok,ok,ok,all inspectors agree
+patch_0227,5,ok,ok,ok,ok,all inspectors agree
+patch_0228,5,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0229,5,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0230,5,slub,hole,slub,slub,majority / house rule
+patch_0231,5,ok,ok,ok,ok,all inspectors agree
+patch_0232,5,hole,hole,hole,hole,all inspectors agree
+patch_0233,5,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0234,5,ok,ok,ok,ok,all inspectors agree
+patch_0235,5,stain,ok,ok,ok,majority / house rule
+patch_0236,5,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0237,5,ok,hole,ok,ok,majority / house rule
+patch_0238,5,ok,ok,ok,ok,all inspectors agree
+patch_0239,5,slub,slub,slub,slub,all inspectors agree
+patch_0240,5,stain,stain,ok,stain,majority / house rule
+patch_0241,5,ok,ok,ok,ok,all inspectors agree
+patch_0242,5,stain,stain,ok,stain,majority / house rule
+patch_0243,5,stain,stain,stain,stain,all inspectors agree
+patch_0244,5,stain,stain,ok,stain,majority / house rule
+patch_0245,5,hole,hole,hole,hole,all inspectors agree
+patch_0246,5,broken_end,ok,broken_end,broken_end,majority / house rule
+patch_0247,5,stain,stain,stain,stain,all inspectors agree
+patch_0248,5,ok,ok,ok,ok,all inspectors agree
+patch_0249,5,hole,hole,hole,hole,all inspectors agree
+patch_0250,5,hole,hole,hole,hole,all inspectors agree
+patch_0251,6,slub,slub,slub,slub,all inspectors agree
+patch_0252,6,ok,ok,ok,ok,all inspectors agree
+patch_0253,6,hole,hole,hole,hole,all inspectors agree
+patch_0254,6,slub,slub,slub,slub,all inspectors agree
+patch_0255,6,slub,slub,slub,slub,all inspectors agree
+patch_0256,6,slub,stain,slub,slub,majority / house rule
+patch_0257,6,ok,ok,ok,ok,all inspectors agree
+patch_0258,6,ok,ok,ok,ok,all inspectors agree
+patch_0259,6,slub,slub,slub,slub,all inspectors agree
+patch_0260,6,stain,stain,stain,stain,all inspectors agree
+patch_0261,6,hole,hole,hole,hole,all inspectors agree
+patch_0262,6,ok,ok,ok,ok,all inspectors agree
+patch_0263,6,slub,slub,slub,slub,all inspectors agree
+patch_0264,6,ok,ok,ok,ok,all inspectors agree
+patch_0265,6,hole,hole,hole,hole,all inspectors agree
+patch_0266,6,broken_end,broken_end,slub,broken_end,majority / house rule
+patch_0267,6,ok,ok,ok,ok,all inspectors agree
+patch_0268,6,stain,stain,stain,stain,all inspectors agree
+patch_0269,6,slub,slub,slub,slub,all inspectors agree
+patch_0270,6,ok,ok,ok,ok,all inspectors agree
+patch_0271,6,stain,stain,stain,stain,all inspectors agree
+patch_0272,6,ok,ok,ok,ok,all inspectors agree
+patch_0273,6,ok,ok,ok,ok,all inspectors agree
+patch_0274,6,ok,ok,ok,ok,all inspectors agree
+patch_0275,6,hole,stain,stain,stain,majority / house rule
+patch_0276,6,ok,slub,ok,ok,majority / house rule
+patch_0277,6,ok,stain,ok,ok,majority / house rule
+patch_0278,6,ok,ok,ok,ok,all inspectors agree
+patch_0279,6,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0280,6,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0281,6,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0282,6,stain,ok,ok,ok,majority / house rule
+patch_0283,6,slub,slub,slub,slub,all inspectors agree
+patch_0284,6,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0285,6,ok,ok,ok,ok,all inspectors agree
+patch_0286,6,hole,hole,hole,hole,all inspectors agree
+patch_0287,6,hole,hole,hole,hole,all inspectors agree
+patch_0288,6,stain,stain,ok,stain,majority / house rule
+patch_0289,6,ok,ok,ok,ok,all inspectors agree
+patch_0290,6,slub,hole,slub,slub,majority / house rule
+patch_0291,6,slub,slub,slub,slub,all inspectors agree
+patch_0292,6,stain,stain,stain,stain,all inspectors agree
+patch_0293,6,stain,stain,stain,stain,all inspectors agree
+patch_0294,6,stain,slub,stain,stain,majority / house rule
+patch_0295,6,ok,ok,ok,ok,all inspectors agree
+patch_0296,6,broken_end,broken_end,broken_end,broken_end,all inspectors agree
+patch_0297,6,ok,ok,ok,ok,all inspectors agree
+patch_0298,6,hole,hole,hole,hole,all inspectors agree
+patch_0299,6,stain,hole,stain,stain,majority / house rule
+patch_0300,6,hole,hole,hole,hole,all inspectors agree
+patch_0301,7,stain,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0302,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0303,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0304,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0305,7,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0306,7,broken_end,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0307,7,ok,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0308,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0309,7,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0310,7,stain,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0311,7,broken_end,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0312,7,ok,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0313,7,hole,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0314,7,broken_end,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0315,7,broken_end,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0316,7,stain,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0317,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0318,7,slub,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0319,7,hole,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0320,7,slub,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0321,7,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0322,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0323,7,hole,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0324,7,hole,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0325,7,ok,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0326,7,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0327,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0328,7,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0329,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0330,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0331,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0332,7,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0333,7,ok,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0334,7,hole,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0335,7,stain,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0336,7,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0337,7,slub,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0338,7,stain,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0339,7,broken_end,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0340,7,hole,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0341,7,broken_end,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0342,7,stain,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0343,7,stain,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0344,7,stain,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0345,7,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0346,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0347,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0348,7,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0349,7,ok,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0350,7,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0351,8,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0352,8,hole,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0353,8,slub,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0354,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0355,8,slub,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0356,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0357,8,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0358,8,stain,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0359,8,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0360,8,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0361,8,slub,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0362,8,stain,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0363,8,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0364,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0365,8,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0366,8,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0367,8,broken_end,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0368,8,slub,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0369,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0370,8,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0371,8,hole,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0372,8,ok,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0373,8,broken_end,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0374,8,stain,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0375,8,hole,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0376,8,broken_end,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0377,8,hole,,broken_end,broken_end,"C only (A paper labels shifted, dropped)"
+patch_0378,8,slub,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0379,8,stain,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0380,8,stain,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0381,8,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0382,8,slub,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0383,8,stain,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0384,8,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0385,8,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0386,8,hole,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0387,8,stain,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0388,8,slub,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0389,8,hole,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0390,8,slub,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0391,8,hole,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0392,8,slub,,hole,hole,"C only (A paper labels shifted, dropped)"
+patch_0393,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0394,8,ok,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0395,8,stain,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0396,8,slub,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0397,8,ok,,slub,slub,"C only (A paper labels shifted, dropped)"
+patch_0398,8,hole,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0399,8,ok,,stain,stain,"C only (A paper labels shifted, dropped)"
+patch_0400,8,,,ok,ok,"C only (A paper labels shifted, dropped)"
+patch_0401,9,hole,,hole,hole,all inspectors agree
+patch_0402,9,ok,,ok,ok,all inspectors agree
+patch_0403,9,slub,,slub,slub,all inspectors agree
+patch_0404,9,slub,,broken_end,slub,majority / house rule
+patch_0405,9,ok,,ok,ok,all inspectors agree
+patch_0406,9,ok,,ok,ok,all inspectors agree
+patch_0407,9,slub,,slub,slub,all inspectors agree
+patch_0408,9,ok,,ok,ok,all inspectors agree
+patch_0409,9,stain,,stain,stain,all inspectors agree
+patch_0410,9,slub,,slub,slub,all inspectors agree
+patch_0411,9,stain,,hole,stain,majority / house rule
+patch_0412,9,ok,,stain,ok,majority / house rule
+patch_0413,9,ok,,ok,ok,all inspectors agree
+patch_0414,9,stain,,stain,stain,all inspectors agree
+patch_0415,9,stain,,stain,stain,all inspectors agree
+patch_0416,9,ok,,ok,ok,all inspectors agree
+patch_0417,9,ok,,ok,ok,all inspectors agree
+patch_0418,9,hole,,hole,hole,all inspectors agree
+patch_0419,9,ok,,ok,ok,all inspectors agree
+patch_0420,9,slub,,slub,slub,all inspectors agree
+patch_0421,9,ok,,ok,ok,all inspectors agree
+patch_0422,9,hole,,hole,hole,all inspectors agree
+patch_0423,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0424,9,hole,,hole,hole,all inspectors agree
+patch_0425,9,stain,,stain,stain,all inspectors agree
+patch_0426,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0427,9,stain,,stain,stain,all inspectors agree
+patch_0428,9,slub,,slub,slub,all inspectors agree
+patch_0429,9,ok,,ok,ok,all inspectors agree
+patch_0430,9,hole,,hole,hole,all inspectors agree
+patch_0431,9,stain,,hole,stain,majority / house rule
+patch_0432,9,ok,,stain,ok,majority / house rule
+patch_0433,9,ok,,ok,ok,all inspectors agree
+patch_0434,9,ok,,ok,ok,all inspectors agree
+patch_0435,9,ok,,ok,ok,all inspectors agree
+patch_0436,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0437,9,stain,,stain,stain,all inspectors agree
+patch_0438,9,hole,,hole,hole,all inspectors agree
+patch_0439,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0440,9,slub,,slub,slub,all inspectors agree
+patch_0441,9,hole,,hole,hole,all inspectors agree
+patch_0442,9,ok,,ok,ok,all inspectors agree
+patch_0443,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0444,9,ok,,ok,ok,all inspectors agree
+patch_0445,9,slub,,slub,slub,all inspectors agree
+patch_0446,9,stain,,stain,stain,all inspectors agree
+patch_0447,9,broken_end,,broken_end,broken_end,all inspectors agree
+patch_0448,9,slub,,slub,slub,all inspectors agree
+patch_0449,9,ok,,ok,ok,all inspectors agree
+patch_0450,9,ok,,ok,ok,all inspectors agree
