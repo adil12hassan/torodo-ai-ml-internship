@@ -16,4 +16,4 @@ Each task lives in its own folder, in order:
 ## About me
 
 Syed Adil Hassan - BS IT student, full stack and Rust developer, founder of ARQYON Tech.
-[GitHub](https://github.com/adil12hassan) · [LinkedIn](https://www.linkedin.com/in/syedadilhassan/) · [Portfolio](https://code-with-hassan-phi.vercel.app)
+[GitHub](https://github.com/syedadilhassan) · [LinkedIn](https://www.linkedin.com/in/syedadilhassan/) · [Portfolio](https://code-with-hassan-phi.vercel.app)
